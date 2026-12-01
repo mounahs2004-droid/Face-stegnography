@@ -1,0 +1,6 @@
+face-recognition
+numpy
+pymongo
+Pillow
+Flask
+Werkzeug
